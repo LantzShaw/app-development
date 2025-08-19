@@ -1,0 +1,8 @@
+
+App Thinning Size Report for All Variants of VunoirA
+
+Variant: VunoirA-815531D7-7CCC-4116-809D-C635BEE0D211.ipa
+Supported variant descriptors: [device: iPhone11,8, os-version: 18.0], [device: iPhone12,1, os-version: 17.0], [device: iPhone11,8, os-version: 15.0], [device: iPhone11,8, os-version: 17.0], [device: iPhone12,1, os-version: 17.4], [device: iPhone11,8, os-version: 16.0], [device: iPhone12,1, os-version: 18.0], [device: iPhone11,8, os-version: 17.4], [device: iPhone12,1, os-version: 15.0], and [device: iPhone12,1, os-version: 16.0]
+App + On Demand Resources size: 7.2 MB compressed, 17.5 MB uncompressed
+App size: 7.2 MB compressed, 17.5 MB uncompressed
+On Demand Resources size: Zero KB compressed, Zero KB uncompressed

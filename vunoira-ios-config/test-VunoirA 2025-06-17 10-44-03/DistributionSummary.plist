@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>VunoirA.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>buildNumber</key>
+			<string>1</string>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>B442AC75D6382FB94EC7B9D730CC49A9956A7B28</string>
+				<key>dateExpires</key>
+				<string>2026/6/16</string>
+				<key>type</key>
+				<string>Apple Development</string>
+			</dict>
+			<key>embeddedBinaries</key>
+			<array>
+				<dict>
+					<key>architectures</key>
+					<array>
+						<string>arm64</string>
+					</array>
+					<key>buildNumber</key>
+					<string>0.12.0</string>
+					<key>certificate</key>
+					<dict>
+						<key>SHA1</key>
+						<string>B442AC75D6382FB94EC7B9D730CC49A9956A7B28</string>
+						<key>dateExpires</key>
+						<string>2026/6/16</string>
+						<key>type</key>
+						<string>Apple Development</string>
+					</dict>
+					<key>name</key>
+					<string>hermes.framework</string>
+					<key>team</key>
+					<dict>
+						<key>id</key>
+						<string>ZV95AUTRMA</string>
+						<key>name</key>
+						<string>Elif Aydak</string>
+					</dict>
+					<key>versionNumber</key>
+					<string>0.12.0</string>
+				</dict>
+			</array>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>ZV95AUTRMA.com.vunoira</string>
+				<key>com.apple.developer.associated-domains</key>
+				<array>
+					<string>applinks:vunoir.onelink.me</string>
+				</array>
+				<key>com.apple.developer.team-identifier</key>
+				<string>ZV95AUTRMA</string>
+				<key>get-task-allow</key>
+				<true/>
+			</dict>
+			<key>name</key>
+			<string>VunoirA.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>dab2d4fc-0ca3-4b24-bfff-547e00899005</string>
+				<key>dateExpires</key>
+				<string>2026/6/16</string>
+				<key>name</key>
+				<string>dev_s</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>ZV95AUTRMA</string>
+				<key>name</key>
+				<string>Elif Aydak</string>
+			</dict>
+			<key>versionNumber</key>
+			<string>1.0.0</string>
+		</dict>
+	</array>
+</dict>
+</plist>
